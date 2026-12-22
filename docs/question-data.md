@@ -54,7 +54,7 @@ python3 scripts/build_data.py questions.json scripts/catalog/en img/ src/data
   For picture-option questions only `[answer, "English question"]`; options become "Image 1..4" or stay "1..4".
 - **State questions:** generated from templates in `state_q()`. Answers come from small tables in the script:
   `COAT` (coat of arms image per state), `MAP` (map number per state), `DISTRICT`, `CAPITAL`, `VOTE_18`
-  (states where the municipal voting age is 18: BY, HE, SN), Bremen's Landtag term of 4 years, flag colors
+  (states where the municipal voting age is 18: BY, HE, RP, SL, SN), Bremen's Landtag term of 4 years, flag colors
   (always option 2 in this catalog), the head-of-government title, and "which minister does X not have" (foreign).
 
 ### translations_az.py: Azerbaijani
@@ -197,13 +197,14 @@ additions. DeepL's own output was not used as the translation (it changed meanin
 
 ## Review status
 
-Answers were compiled by the AI agent from its own knowledge plus a visual check of every picture question;
-they were **not** taken from an official answer key. Before release:
+Answers were compiled by the AI agent from its own knowledge plus a visual check of every picture question, and
+checked against the official key on 2026-12-22 (see below).
 
-- [ ] Check all 460 answers against the BAMF online test centre (oet.bamf.de) or another trusted key.
-- [ ] Specifically double-check **SL-4** (Saarland municipal voting age set to 16), and the time-sensitive ones:
-      g72 (chancellor: Friedrich Merz), g73 (largest groups: CDU/CSU and AfD), g75 (head of state: Steinmeier),
-      g213 (84 million inhabitants).
+- [x] Check all 460 answers against the BAMF online test centre (oet.bamf.de), which marks the correct option.
+      **Done 2026-12-22:** 458 matched; **RP-4** and **SL-4** (municipal voting age) were 16 and are now 18 (1.11.1).
+      The questions, options and images also matched the catalog PDF, still *Stand 07.05.2025* on that day.
+- [ ] Re-check the time-sensitive answers from time to time: g72 (chancellor: Friedrich Merz), g73 (largest groups:
+      CDU/CSU and AfD), g75 (head of state: Steinmeier), g213 (84 million inhabitants).
 - [ ] Have a fluent speaker proofread the English translations (they are unofficial and marked as such in the app).
       A machine-assisted review against the rules above was done on 2026-11-04.
 - [ ] Have a native speaker proofread the Azerbaijani translations and UI strings (machine-assisted review 2026-11-11).
