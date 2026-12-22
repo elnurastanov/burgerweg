@@ -38,7 +38,7 @@ DISTRICT = {"BW": "Neckar-Odenwald-Kreis", "BY": "Altötting", "BE": "Pankow", "
 CAPITAL = {"BW": "Stuttgart.", "BY": "München.", "BB": "Potsdam.", "HE": "Wiesbaden.", "MV": "Schwerin.",
            "NI": "Hannover.", "NW": "Düsseldorf.", "RP": "Mainz.", "SL": "Saarbrücken.", "SN": "Dresden.",
            "ST": "Magdeburg.", "SH": "Kiel.", "TH": "Erfurt."}
-VOTE_18 = {"BY", "HE", "SN"}
+VOTE_18 = {"BY", "HE", "RP", "SL", "SN"}
 COLORS = {"blau": "blue", "weiß": "white", "rot": "red", "schwarz": "black", "gold": "gold",
           "grün": "green", "gelb": "yellow"}
 PLACE_EN = {"Köln.": "Cologne.", "München.": "Munich.", "Nürnberg.": "Nuremberg.", "Hannover.": "Hanover.",

@@ -1,6 +1,6 @@
 # Specification: Bürgerweg (Einbürgerungstest app)
 
-Version 1.1 · 2026-10-29 · Status: **MVP implemented**, answer key pending review
+Version 1.1 · 2026-10-29 · Status: **MVP implemented**, answer key checked 2026-12-22
 
 This is the contract for what the app must do. Other docs explain *how* it's done:
 [product.md](product.md) (screens), [architecture.md](architecture.md) (code),
@@ -69,7 +69,7 @@ PWA), and paid app stores. The MVP must stay **free to build, host and publish**
 | QC-4 | In practice, choosing an answer MUST immediately show correct (green) or wrong (red, with the correct answer highlighted). | ✅ |
 | QC-5 | The user MUST be able to star questions and go to the previous / next question within the current list. | ✅ |
 | QC-6 | Question content MUST be shown in German (the test language); a translation MAY be shown below it (see 3.6). | ✅ |
-| QC-7 | Every question's marked correct answer MUST be correct. | ⚠️ compiled for this app, pending review ([question-data.md](question-data.md#review-status)) |
+| QC-7 | Every question's marked correct answer MUST be correct. | ✅ all 460 checked against the BAMF online test centre on 2026-12-22 ([question-data.md](question-data.md#review-status)) |
 
 ### 3.4 Exam simulator
 
@@ -188,7 +188,7 @@ PWA), and paid app stores. The MVP must stay **free to build, host and publish**
 
 ## 6. Release acceptance checklist
 
-- [ ] QC-7: all 460 answers reviewed against an authoritative key; time-sensitive answers rechecked (chancellor,
+- [x] QC-7: all 460 answers reviewed against an authoritative key; time-sensitive answers rechecked (chancellor,
       largest groups, head of state, population, voting ages).
 - [ ] English translations proofread.
 - [ ] Rights for the five third-party catalog photos confirmed, or the photos replaced (see `NOTICE.md`).
